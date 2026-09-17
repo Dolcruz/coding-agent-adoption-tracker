@@ -1,0 +1,204 @@
+{
+  "daily_selected_run_id": "35236638689-1",
+  "day": "2026-09-17",
+  "limitations": "Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallsstichprobe und keine Schätzung für ganz GitHub. Gezählt werden versionierte Konfigurations- und Anweisungsdateien, nicht tatsächliche Agentenaufrufe, Nutzer oder Produktivität. Fehlende, nicht erreichbare oder abgeschnittene Repository-Bäume bleiben unbekannt, nicht negativ. Testdaten, Beispiele, Templates und vendorte Verzeichnisse sind ausgeschlossen. Datei-SHAs zeigen Änderungen zwischen Beobachtungen; first_seen ist nicht das historische Einführungsdatum. Nur Metadaten und Pfade/SHA-Werte werden gelesen; fremder Code und Agentenanweisungen werden nie ausgeführt. Die Hauptquote ist nur bei vollständig beobachtetem Panel verfügbar. Neue Panel- oder Regelversionen bilden neue Messreihen.",
+  "metrics": {
+    "marker_files_observed": 28,
+    "marker_prevalence_percent": 40.0,
+    "observed_repositories": 30,
+    "panel_repositories": 30,
+    "repositories_with_markers_observed": 12
+  },
+  "observed_at": "2026-09-17T14:53:55.847178+00:00",
+  "protocol_id": "27d5acd9d31762422e24",
+  "run_id": "35236638689-1",
+  "sources": [
+    {
+      "count": 0,
+      "error": null,
+      "source": "qgis/QGIS",
+      "status": "complete"
+    },
+    {
+      "count": 1,
+      "error": null,
+      "source": "OSGeo/gdal",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "OSGeo/PROJ",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "geopandas/geopandas",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "rasterio/rasterio",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "shapely/shapely",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "numpy/numpy",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "scipy/scipy",
+      "status": "complete"
+    },
+    {
+      "count": 1,
+      "error": null,
+      "source": "pandas-dev/pandas",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "matplotlib/matplotlib",
+      "status": "complete"
+    },
+    {
+      "count": 2,
+      "error": null,
+      "source": "sympy/sympy",
+      "status": "complete"
+    },
+    {
+      "count": 1,
+      "error": null,
+      "source": "pydata/xarray",
+      "status": "complete"
+    },
+    {
+      "count": 1,
+      "error": null,
+      "source": "django/django",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "pallets/flask",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "fastapi/fastapi",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "vuejs/core",
+      "status": "complete"
+    },
+    {
+      "count": 1,
+      "error": null,
+      "source": "sveltejs/svelte",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "expressjs/express",
+      "status": "complete"
+    },
+    {
+      "count": 1,
+      "error": null,
+      "source": "git/git",
+      "status": "complete"
+    },
+    {
+      "count": 1,
+      "error": null,
+      "source": "neovim/neovim",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "pytest-dev/pytest",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "psf/black",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "prettier/prettier",
+      "status": "complete"
+    },
+    {
+      "count": 2,
+      "error": null,
+      "source": "eslint/eslint",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "redis/redis",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "curl/curl",
+      "status": "complete"
+    },
+    {
+      "count": 0,
+      "error": null,
+      "source": "nginx/nginx",
+      "status": "complete"
+    },
+    {
+      "count": 1,
+      "error": null,
+      "source": "caddyserver/caddy",
+      "status": "complete"
+    },
+    {
+      "count": 2,
+      "error": null,
+      "source": "prometheus/prometheus",
+      "status": "complete"
+    },
+    {
+      "count": 14,
+      "error": null,
+      "source": "grafana/grafana",
+      "status": "complete"
+    }
+  ],
+  "status": "complete",
+  "synthetic": false,
+  "weekly": {
+    "changes": {},
+    "days": 7,
+    "status": "insufficient_comparable_history"
+  }
+}

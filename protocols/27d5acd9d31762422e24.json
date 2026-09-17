@@ -1,0 +1,128 @@
+{
+  "measurement_version": "curated-artifact-panel-v1",
+  "panel": [
+    {
+      "category": "geospatial",
+      "repo": "qgis/QGIS"
+    },
+    {
+      "category": "geospatial",
+      "repo": "OSGeo/gdal"
+    },
+    {
+      "category": "geospatial",
+      "repo": "OSGeo/PROJ"
+    },
+    {
+      "category": "geospatial",
+      "repo": "geopandas/geopandas"
+    },
+    {
+      "category": "geospatial",
+      "repo": "rasterio/rasterio"
+    },
+    {
+      "category": "geospatial",
+      "repo": "shapely/shapely"
+    },
+    {
+      "category": "scientific",
+      "repo": "numpy/numpy"
+    },
+    {
+      "category": "scientific",
+      "repo": "scipy/scipy"
+    },
+    {
+      "category": "scientific",
+      "repo": "pandas-dev/pandas"
+    },
+    {
+      "category": "scientific",
+      "repo": "matplotlib/matplotlib"
+    },
+    {
+      "category": "scientific",
+      "repo": "sympy/sympy"
+    },
+    {
+      "category": "scientific",
+      "repo": "pydata/xarray"
+    },
+    {
+      "category": "web",
+      "repo": "django/django"
+    },
+    {
+      "category": "web",
+      "repo": "pallets/flask"
+    },
+    {
+      "category": "web",
+      "repo": "fastapi/fastapi"
+    },
+    {
+      "category": "web",
+      "repo": "vuejs/core"
+    },
+    {
+      "category": "web",
+      "repo": "sveltejs/svelte"
+    },
+    {
+      "category": "web",
+      "repo": "expressjs/express"
+    },
+    {
+      "category": "developer_tools",
+      "repo": "git/git"
+    },
+    {
+      "category": "developer_tools",
+      "repo": "neovim/neovim"
+    },
+    {
+      "category": "developer_tools",
+      "repo": "pytest-dev/pytest"
+    },
+    {
+      "category": "developer_tools",
+      "repo": "psf/black"
+    },
+    {
+      "category": "developer_tools",
+      "repo": "prettier/prettier"
+    },
+    {
+      "category": "developer_tools",
+      "repo": "eslint/eslint"
+    },
+    {
+      "category": "systems",
+      "repo": "redis/redis"
+    },
+    {
+      "category": "systems",
+      "repo": "curl/curl"
+    },
+    {
+      "category": "systems",
+      "repo": "nginx/nginx"
+    },
+    {
+      "category": "systems",
+      "repo": "caddyserver/caddy"
+    },
+    {
+      "category": "systems",
+      "repo": "prometheus/prometheus"
+    },
+    {
+      "category": "systems",
+      "repo": "grafana/grafana"
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Purposive frozen panel of 30 established non-agent-tool projects, six per field; not a random GitHub sample.",
+  "study_end": "2027-09-17"
+}
