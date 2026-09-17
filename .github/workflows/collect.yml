@@ -1,0 +1,65 @@
+name: Daily observation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tracker.py', 'common.py', 'runner.py', 'state.py', 'config.json', '.github/workflows/collect.yml']
+  schedule:
+    - cron: '37 6 * * *'
+      timezone: Europe/Berlin
+permissions:
+  contents: read
+concurrency:
+  group: observatory-data-writer
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.event.repository.private == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check study window
+        id: window
+        run: |
+          python - <<'PYCODE'
+          import json,os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          cfg=json.load(open('config.json'))
+          active=datetime.now(ZoneInfo('Europe/Berlin')).date().isoformat()<=cfg['study_end']
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write(f'active={str(active).lower()}\n')
+          PYCODE
+      - name: Offline regression and persistence tests
+        if: steps.window.outputs.active == 'true'
+        run: python -m unittest discover -v
+      - name: Restore persistent data branch
+        if: steps.window.outputs.active == 'true'
+        run: python state.py prepare
+      - name: Collect and build reports; retain failure evidence
+        if: steps.window.outputs.active == 'true'
+        id: observation
+        continue-on-error: true
+        env:
+          DATA_DIR: .data
+          GH_READ_TOKEN: ${{ github.token }}
+        run: python -u runner.py
+      - name: Commit observations and reports to data branch
+        if: steps.window.outputs.active == 'true'
+        run: python state.py save
+      - name: Publish readable run summary
+        if: always() && steps.window.outputs.active == 'true'
+        run: |
+          if [ -f .data/reports/SUMMARY.md ]; then
+            cat .data/reports/SUMMARY.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Fail visibly when collection was incomplete
+        if: steps.observation.outcome == 'failure'
+        run: |
+          echo '::error::Incomplete observation. Any captured data was retained. Read the source diagnostics in the run summary and data/reports/latest.json.'
+          exit 1
