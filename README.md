@@ -1,12 +1,12 @@
 # Coding-Agenten in Softwareprojekten
 
-Stand: 2026-09-21 · Status: **complete** · Messreihe `27d5acd9d31762422e24`
+Stand: 2026-09-22 · Status: **complete** · Messreihe `27d5acd9d31762422e24`
 
 - panel_repositories: 30
 - observed_repositories: 30
-- repositories_with_markers_observed: 12
-- marker_prevalence_percent: 40.0
-- marker_files_observed: 28
+- repositories_with_markers_observed: 13
+- marker_prevalence_percent: 43.3333
+- marker_files_observed: 29
 
 ## Einordnung
 
