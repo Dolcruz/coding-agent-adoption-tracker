@@ -1,20 +1,20 @@
 {
-  "daily_selected_run_id": "35843226441-1",
-  "day": "2026-09-23",
+  "daily_selected_run_id": "35981417459-1",
+  "day": "2026-09-24",
   "limitations": "Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallsstichprobe und keine Schätzung für ganz GitHub. Gezählt werden versionierte Konfigurations- und Anweisungsdateien, nicht tatsächliche Agentenaufrufe, Nutzer oder Produktivität. Fehlende, nicht erreichbare oder abgeschnittene Repository-Bäume bleiben unbekannt, nicht negativ. Testdaten, Beispiele, Templates und vendorte Verzeichnisse sind ausgeschlossen. Datei-SHAs zeigen Änderungen zwischen Beobachtungen; first_seen ist nicht das historische Einführungsdatum. Nur Metadaten und Pfade/SHA-Werte werden gelesen; fremder Code und Agentenanweisungen werden nie ausgeführt. Die Hauptquote ist nur bei vollständig beobachtetem Panel verfügbar. Neue Panel- oder Regelversionen bilden neue Messreihen.",
   "metrics": {
-    "marker_files_observed": 29,
-    "marker_prevalence_percent": 43.3333,
+    "marker_files_observed": 27,
+    "marker_prevalence_percent": 40.0,
     "observed_repositories": 30,
     "panel_repositories": 30,
-    "repositories_with_markers_observed": 13
+    "repositories_with_markers_observed": 12
   },
-  "observed_at": "2026-09-23T09:29:29.547924+00:00",
+  "observed_at": "2026-09-24T09:28:22.638574+00:00",
   "protocol_id": "27d5acd9d31762422e24",
-  "run_id": "35843226441-1",
+  "run_id": "35981417459-1",
   "sources": [
     {
-      "count": 1,
+      "count": 0,
       "error": null,
       "source": "qgis/QGIS",
       "status": "complete"
@@ -152,7 +152,7 @@
       "status": "complete"
     },
     {
-      "count": 2,
+      "count": 1,
       "error": null,
       "source": "eslint/eslint",
       "status": "complete"
@@ -197,8 +197,34 @@
   "status": "complete",
   "synthetic": false,
   "weekly": {
-    "changes": {},
+    "changes": {
+      "marker_files_observed": {
+        "absolute_change": -1.0,
+        "current": 27.0,
+        "previous": 28.0
+      },
+      "marker_prevalence_percent": {
+        "absolute_change": 0.0,
+        "current": 40.0,
+        "previous": 40.0
+      },
+      "observed_repositories": {
+        "absolute_change": 0.0,
+        "current": 30.0,
+        "previous": 30.0
+      },
+      "panel_repositories": {
+        "absolute_change": 0.0,
+        "current": 30.0,
+        "previous": 30.0
+      },
+      "repositories_with_markers_observed": {
+        "absolute_change": 0.0,
+        "current": 12.0,
+        "previous": 12.0
+      }
+    },
     "days": 7,
-    "status": "insufficient_comparable_history"
+    "status": "comparable_endpoints_not_causal"
   }
 }
