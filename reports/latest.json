@@ -1,6 +1,6 @@
 {
-  "daily_selected_run_id": "36414109487-1",
-  "day": "2026-09-28",
+  "daily_selected_run_id": "36558204818-1",
+  "day": "2026-09-29",
   "limitations": "Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallsstichprobe und keine Schätzung für ganz GitHub. Gezählt werden versionierte Konfigurations- und Anweisungsdateien, nicht tatsächliche Agentenaufrufe, Nutzer oder Produktivität. Fehlende, nicht erreichbare oder abgeschnittene Repository-Bäume bleiben unbekannt, nicht negativ. Testdaten, Beispiele, Templates und vendorte Verzeichnisse sind ausgeschlossen. Datei-SHAs zeigen Änderungen zwischen Beobachtungen; first_seen ist nicht das historische Einführungsdatum. Nur Metadaten und Pfade/SHA-Werte werden gelesen; fremder Code und Agentenanweisungen werden nie ausgeführt. Die Hauptquote ist nur bei vollständig beobachtetem Panel verfügbar. Neue Panel- oder Regelversionen bilden neue Messreihen.",
   "metrics": {
     "marker_files_observed": 27,
@@ -9,9 +9,9 @@
     "panel_repositories": 30,
     "repositories_with_markers_observed": 12
   },
-  "observed_at": "2026-09-28T11:11:07.865820+00:00",
+  "observed_at": "2026-09-29T10:52:12.509612+00:00",
   "protocol_id": "27d5acd9d31762422e24",
-  "run_id": "36414109487-1",
+  "run_id": "36558204818-1",
   "sources": [
     {
       "count": 0,
@@ -199,14 +199,14 @@
   "weekly": {
     "changes": {
       "marker_files_observed": {
-        "absolute_change": -1.0,
+        "absolute_change": -2.0,
         "current": 27.0,
-        "previous": 28.0
+        "previous": 29.0
       },
       "marker_prevalence_percent": {
-        "absolute_change": 0.0,
+        "absolute_change": -3.3333000000000013,
         "current": 40.0,
-        "previous": 40.0
+        "previous": 43.3333
       },
       "observed_repositories": {
         "absolute_change": 0.0,
@@ -219,9 +219,9 @@
         "previous": 30.0
       },
       "repositories_with_markers_observed": {
-        "absolute_change": 0.0,
+        "absolute_change": -1.0,
         "current": 12.0,
-        "previous": 12.0
+        "previous": 13.0
       }
     },
     "days": 7,
