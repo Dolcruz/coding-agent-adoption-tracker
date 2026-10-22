@@ -1,17 +1,17 @@
 {
-  "daily_selected_run_id": "39577789716-1",
-  "day": "2026-10-21",
+  "daily_selected_run_id": "39756494410-1",
+  "day": "2026-10-22",
   "limitations": "Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallsstichprobe und keine Schätzung für ganz GitHub. Gezählt werden versionierte Konfigurations- und Anweisungsdateien, nicht tatsächliche Agentenaufrufe, Nutzer oder Produktivität. Fehlende, nicht erreichbare oder abgeschnittene Repository-Bäume bleiben unbekannt, nicht negativ. Testdaten, Beispiele, Templates und vendorte Verzeichnisse sind ausgeschlossen. Datei-SHAs zeigen Änderungen zwischen Beobachtungen; first_seen ist nicht das historische Einführungsdatum. Nur Metadaten und Pfade/SHA-Werte werden gelesen; fremder Code und Agentenanweisungen werden nie ausgeführt. Die Hauptquote ist nur bei vollständig beobachtetem Panel verfügbar. Neue Panel- oder Regelversionen bilden neue Messreihen.",
   "metrics": {
-    "marker_files_observed": 28,
+    "marker_files_observed": 29,
     "marker_prevalence_percent": 43.3333,
     "observed_repositories": 30,
     "panel_repositories": 30,
     "repositories_with_markers_observed": 13
   },
-  "observed_at": "2026-10-21T09:32:52.608116+00:00",
+  "observed_at": "2026-10-22T09:34:46.179426+00:00",
   "protocol_id": "27d5acd9d31762422e24",
-  "run_id": "39577789716-1",
+  "run_id": "39756494410-1",
   "sources": [
     {
       "count": 1,
@@ -80,7 +80,7 @@
       "status": "complete"
     },
     {
-      "count": 1,
+      "count": 2,
       "error": null,
       "source": "pydata/xarray",
       "status": "complete"
@@ -199,8 +199,8 @@
   "weekly": {
     "changes": {
       "marker_files_observed": {
-        "absolute_change": 0.0,
-        "current": 28.0,
+        "absolute_change": 1.0,
+        "current": 29.0,
         "previous": 28.0
       },
       "marker_prevalence_percent": {
