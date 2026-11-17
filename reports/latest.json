@@ -1,17 +1,17 @@
 {
-  "daily_selected_run_id": "43880616471-1",
-  "day": "2026-11-16",
+  "daily_selected_run_id": "44107316932-1",
+  "day": "2026-11-17",
   "limitations": "Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallsstichprobe und keine Schätzung für ganz GitHub. Gezählt werden versionierte Konfigurations- und Anweisungsdateien, nicht tatsächliche Agentenaufrufe, Nutzer oder Produktivität. Fehlende, nicht erreichbare oder abgeschnittene Repository-Bäume bleiben unbekannt, nicht negativ. Testdaten, Beispiele, Templates und vendorte Verzeichnisse sind ausgeschlossen. Datei-SHAs zeigen Änderungen zwischen Beobachtungen; first_seen ist nicht das historische Einführungsdatum. Nur Metadaten und Pfade/SHA-Werte werden gelesen; fremder Code und Agentenanweisungen werden nie ausgeführt. Die Hauptquote ist nur bei vollständig beobachtetem Panel verfügbar. Neue Panel- oder Regelversionen bilden neue Messreihen.",
   "metrics": {
-    "marker_files_observed": 30,
+    "marker_files_observed": 31,
     "marker_prevalence_percent": 43.3333,
     "observed_repositories": 30,
     "panel_repositories": 30,
     "repositories_with_markers_observed": 13
   },
-  "observed_at": "2026-11-16T13:56:28.459629+00:00",
+  "observed_at": "2026-11-17T14:49:30.542601+00:00",
   "protocol_id": "27d5acd9d31762422e24",
-  "run_id": "43880616471-1",
+  "run_id": "44107316932-1",
   "sources": [
     {
       "count": 1,
@@ -188,7 +188,7 @@
       "status": "complete"
     },
     {
-      "count": 15,
+      "count": 16,
       "error": null,
       "source": "grafana/grafana",
       "status": "complete"
@@ -199,8 +199,8 @@
   "weekly": {
     "changes": {
       "marker_files_observed": {
-        "absolute_change": 0.0,
-        "current": 30.0,
+        "absolute_change": 1.0,
+        "current": 31.0,
         "previous": 30.0
       },
       "marker_prevalence_percent": {
