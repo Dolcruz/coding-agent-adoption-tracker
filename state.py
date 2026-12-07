@@ -1,4 +1,4 @@
-"""Durable private data-branch worktree. Never force-push or reset existing state."""
+"""Durable data-branch worktree. Never force-push or reset existing state."""
 from __future__ import annotations
 import os
 import subprocess
