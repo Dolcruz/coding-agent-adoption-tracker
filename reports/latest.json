@@ -1,6 +1,6 @@
 {
-  "daily_selected_run_id": "48113971192-1",
-  "day": "2026-12-08",
+  "daily_selected_run_id": "48384621481-1",
+  "day": "2026-12-09",
   "limitations": "Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallsstichprobe und keine Schätzung für ganz GitHub. Gezählt werden versionierte Konfigurations- und Anweisungsdateien, nicht tatsächliche Agentenaufrufe, Nutzer oder Produktivität. Fehlende, nicht erreichbare oder abgeschnittene Repository-Bäume bleiben unbekannt, nicht negativ. Testdaten, Beispiele, Templates und vendorte Verzeichnisse sind ausgeschlossen. Datei-SHAs zeigen Änderungen zwischen Beobachtungen; first_seen ist nicht das historische Einführungsdatum. Nur Metadaten und Pfade/SHA-Werte werden gelesen; fremder Code und Agentenanweisungen werden nie ausgeführt. Die Hauptquote ist nur bei vollständig beobachtetem Panel verfügbar. Neue Panel- oder Regelversionen bilden neue Messreihen.",
   "metrics": {
     "marker_files_observed": 33,
@@ -9,9 +9,9 @@
     "panel_repositories": 30,
     "repositories_with_markers_observed": 13
   },
-  "observed_at": "2026-12-08T17:05:26.463425+00:00",
+  "observed_at": "2026-12-09T19:20:14.414470+00:00",
   "protocol_id": "27d5acd9d31762422e24",
-  "run_id": "48113971192-1",
+  "run_id": "48384621481-1",
   "sources": [
     {
       "count": 1,
@@ -197,8 +197,34 @@
   "status": "complete",
   "synthetic": false,
   "weekly": {
-    "changes": {},
+    "changes": {
+      "marker_files_observed": {
+        "absolute_change": 0.0,
+        "current": 33.0,
+        "previous": 33.0
+      },
+      "marker_prevalence_percent": {
+        "absolute_change": 0.0,
+        "current": 43.3333,
+        "previous": 43.3333
+      },
+      "observed_repositories": {
+        "absolute_change": 0.0,
+        "current": 30.0,
+        "previous": 30.0
+      },
+      "panel_repositories": {
+        "absolute_change": 0.0,
+        "current": 30.0,
+        "previous": 30.0
+      },
+      "repositories_with_markers_observed": {
+        "absolute_change": 0.0,
+        "current": 13.0,
+        "previous": 13.0
+      }
+    },
     "days": 7,
-    "status": "insufficient_comparable_history"
+    "status": "comparable_endpoints_not_causal"
   }
 }
