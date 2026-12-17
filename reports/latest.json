@@ -1,17 +1,17 @@
 {
-  "daily_selected_run_id": "49843765350-1",
-  "day": "2026-12-16",
+  "daily_selected_run_id": "50046414217-1",
+  "day": "2026-12-17",
   "limitations": "Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallsstichprobe und keine Schätzung für ganz GitHub. Gezählt werden versionierte Konfigurations- und Anweisungsdateien, nicht tatsächliche Agentenaufrufe, Nutzer oder Produktivität. Fehlende, nicht erreichbare oder abgeschnittene Repository-Bäume bleiben unbekannt, nicht negativ. Testdaten, Beispiele, Templates und vendorte Verzeichnisse sind ausgeschlossen. Datei-SHAs zeigen Änderungen zwischen Beobachtungen; first_seen ist nicht das historische Einführungsdatum. Nur Metadaten und Pfade/SHA-Werte werden gelesen; fremder Code und Agentenanweisungen werden nie ausgeführt. Die Hauptquote ist nur bei vollständig beobachtetem Panel verfügbar. Neue Panel- oder Regelversionen bilden neue Messreihen.",
   "metrics": {
-    "marker_files_observed": 33,
+    "marker_files_observed": 34,
     "marker_prevalence_percent": 43.3333,
     "observed_repositories": 30,
     "panel_repositories": 30,
     "repositories_with_markers_observed": 13
   },
-  "observed_at": "2026-12-16T16:16:31.728499+00:00",
+  "observed_at": "2026-12-17T11:52:24.791803+00:00",
   "protocol_id": "27d5acd9d31762422e24",
-  "run_id": "49843765350-1",
+  "run_id": "50046414217-1",
   "sources": [
     {
       "count": 1,
@@ -74,7 +74,7 @@
       "status": "complete"
     },
     {
-      "count": 2,
+      "count": 3,
       "error": null,
       "source": "sympy/sympy",
       "status": "complete"
@@ -199,8 +199,8 @@
   "weekly": {
     "changes": {
       "marker_files_observed": {
-        "absolute_change": 0.0,
-        "current": 33.0,
+        "absolute_change": 1.0,
+        "current": 34.0,
         "previous": 33.0
       },
       "marker_prevalence_percent": {
