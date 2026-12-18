@@ -1,6 +1,6 @@
 {
-  "daily_selected_run_id": "50046414217-1",
-  "day": "2026-12-17",
+  "daily_selected_run_id": "50286663897-1",
+  "day": "2026-12-18",
   "limitations": "Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallsstichprobe und keine Schätzung für ganz GitHub. Gezählt werden versionierte Konfigurations- und Anweisungsdateien, nicht tatsächliche Agentenaufrufe, Nutzer oder Produktivität. Fehlende, nicht erreichbare oder abgeschnittene Repository-Bäume bleiben unbekannt, nicht negativ. Testdaten, Beispiele, Templates und vendorte Verzeichnisse sind ausgeschlossen. Datei-SHAs zeigen Änderungen zwischen Beobachtungen; first_seen ist nicht das historische Einführungsdatum. Nur Metadaten und Pfade/SHA-Werte werden gelesen; fremder Code und Agentenanweisungen werden nie ausgeführt. Die Hauptquote ist nur bei vollständig beobachtetem Panel verfügbar. Neue Panel- oder Regelversionen bilden neue Messreihen.",
   "metrics": {
     "marker_files_observed": 34,
@@ -9,9 +9,9 @@
     "panel_repositories": 30,
     "repositories_with_markers_observed": 13
   },
-  "observed_at": "2026-12-17T11:52:24.791803+00:00",
+  "observed_at": "2026-12-18T11:33:41.857059+00:00",
   "protocol_id": "27d5acd9d31762422e24",
-  "run_id": "50046414217-1",
+  "run_id": "50286663897-1",
   "sources": [
     {
       "count": 1,
