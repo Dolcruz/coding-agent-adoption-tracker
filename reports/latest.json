@@ -1,6 +1,6 @@
 {
-  "daily_selected_run_id": "50616845075-1",
-  "day": "2026-12-20",
+  "daily_selected_run_id": "50811060387-1",
+  "day": "2026-12-21",
   "limitations": "Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallsstichprobe und keine Schätzung für ganz GitHub. Gezählt werden versionierte Konfigurations- und Anweisungsdateien, nicht tatsächliche Agentenaufrufe, Nutzer oder Produktivität. Fehlende, nicht erreichbare oder abgeschnittene Repository-Bäume bleiben unbekannt, nicht negativ. Testdaten, Beispiele, Templates und vendorte Verzeichnisse sind ausgeschlossen. Datei-SHAs zeigen Änderungen zwischen Beobachtungen; first_seen ist nicht das historische Einführungsdatum. Nur Metadaten und Pfade/SHA-Werte werden gelesen; fremder Code und Agentenanweisungen werden nie ausgeführt. Die Hauptquote ist nur bei vollständig beobachtetem Panel verfügbar. Neue Panel- oder Regelversionen bilden neue Messreihen.",
   "metrics": {
     "marker_files_observed": 34,
@@ -9,9 +9,9 @@
     "panel_repositories": 30,
     "repositories_with_markers_observed": 13
   },
-  "observed_at": "2026-12-20T11:04:28.195577+00:00",
+  "observed_at": "2026-12-21T13:27:41.463084+00:00",
   "protocol_id": "27d5acd9d31762422e24",
-  "run_id": "50616845075-1",
+  "run_id": "50811060387-1",
   "sources": [
     {
       "count": 1,
@@ -197,34 +197,8 @@
   "status": "complete",
   "synthetic": false,
   "weekly": {
-    "changes": {
-      "marker_files_observed": {
-        "absolute_change": 1.0,
-        "current": 34.0,
-        "previous": 33.0
-      },
-      "marker_prevalence_percent": {
-        "absolute_change": 0.0,
-        "current": 43.3333,
-        "previous": 43.3333
-      },
-      "observed_repositories": {
-        "absolute_change": 0.0,
-        "current": 30.0,
-        "previous": 30.0
-      },
-      "panel_repositories": {
-        "absolute_change": 0.0,
-        "current": 30.0,
-        "previous": 30.0
-      },
-      "repositories_with_markers_observed": {
-        "absolute_change": 0.0,
-        "current": 13.0,
-        "previous": 13.0
-      }
-    },
+    "changes": {},
     "days": 7,
-    "status": "comparable_endpoints_not_causal"
+    "status": "insufficient_comparable_history"
   }
 }
