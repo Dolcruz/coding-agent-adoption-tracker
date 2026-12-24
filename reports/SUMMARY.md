@@ -1,6 +1,6 @@
 # Coding-Agenten in Softwareprojekten
 
-Stand: 2026-12-23 · Status: **complete** · Messreihe `27d5acd9d31762422e24`
+Stand: 2026-12-24 · Status: **complete** · Messreihe `27d5acd9d31762422e24`
 
 - panel_repositories: 30
 - observed_repositories: 30
@@ -14,7 +14,7 @@ Feste, bewusst ausgewählte Gruppe bekannter Nicht-KI-Projekte; keine Zufallssti
 
 ## Wochenvergleich
 
-- marker_files_observed: 33.0 → 34.0
+- marker_files_observed: 34.0 → 34.0
 - marker_prevalence_percent: 43.3333 → 43.3333
 - observed_repositories: 30.0 → 30.0
 - panel_repositories: 30.0 → 30.0
